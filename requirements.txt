@@ -1,0 +1,6 @@
+livekit-agents>=0.7.0
+livekit-plugins-groq
+livekit-plugins-deepgram
+livekit-plugins-silero
+supabase
+python-dotenv
